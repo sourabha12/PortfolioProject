@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Portfolio</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<nav id="navbar">
+    <div class="nav-brand">
+        <span class="highlight">Sourabha</span>
+    </div>
+
+    <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+
+<section id="home" class="hero">
+
+    <div class="hero-content">
+        <p class="greeting">Hello, I'm</p>
+
+        <h1 class="hero-name">Sourabha D</h1>
+
+        <h2 class="hero-role">Full Stack Web Developer</h2>
+
+        <p class="hero-desc">
+            I build beautiful, responsive and modern web applications.
+        </p>
+
+        <div class="hero-buttons">
+            <a href="#projects" class="btn btn-primary">View My Work</a>
+            <a href="#contact" class="btn btn-secondary">Hire Me</a>
+        </div>
+    </div>
+
+    <div class="hero-image">
+        <img src="img1.jpg" alt="Profile Photo" width="300">
+    </div>
+
+</section>
+
+<section id="skills">
+
+    <h2>My Skills</h2>
+
+    <div class="skill-card">
+        <h3>HTML & CSS</h3>
+        <p>90%</p>
+    </div>
+
+    <div class="skill-card">
+        <h3>JavaScript</h3>
+        <p>80%</p>
+    </div>
+
+    <div class="skill-card">
+        <h3>Node.js</h3>
+        <p>70%</p>
+    </div>
+
+</section>
+
+<section id="projects">
+
+    <h2>Projects</h2>
+
+    <div class="project-card">
+        <h3>E-Commerce Store</h3>
+        <p>Full stack shopping website with payment integration.</p>
+    </div>
+
+</section>
+
+<section id="contact">
+
+    <h2>Contact Me</h2>
+
+    <form id="contactForm">
+
+        <input type="text" id="name" placeholder="Your Name" required>
+
+        <input type="email" id="email" placeholder="Your Email" required>
+
+        <input type="text" id="subject" placeholder="Subject">
+
+        <textarea id="message" rows="5" placeholder="Your Message" required></textarea>
+
+        <button type="submit">Send Message</button>
+
+        <p id="form-status"></p>
+
+    </form>
+
+</section>
+
+<script src="script.js"></script>
+
+</body>
+</html>
